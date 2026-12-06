@@ -1,0 +1,9 @@
+{
+  "name": "group-police-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Group Police",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  }
+}
