@@ -1,0 +1,33 @@
+const config = {
+  botName: "Group Police 🚔",
+  adminName: "As Sourov",
+
+  rules: [
+    "গালি নিষিদ্ধ",
+    "অশ্লীল ছবি/ভিডিও নিষিদ্ধ",
+    "Spam নিষিদ্ধ",
+    "অনুমতি ছাড়া Link নিষিদ্ধ",
+    "Sticker নিষিদ্ধ"
+  ],
+
+  warningLimit: 2
+};
+
+const warnings = new Map();
+
+function checkWarning(user) {
+  const count = (warnings.get(user) || 0) + 1;
+  warnings.set(user, count);
+
+  if (count === 1) {
+    return "⚠️ Warning! নিয়ম মেনে চলুন।";
+  }
+
+  if (count === 2) {
+    return "🚨 Admin Alert! As Sourov";
+  }
+
+  return "👮 Admin-এর সিদ্ধান্ত প্রয়োজন।";
+}
+
+console.log("Group Police Bot Ready 🚔");
